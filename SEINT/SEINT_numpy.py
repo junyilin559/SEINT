@@ -49,7 +49,7 @@ def SEINT(
     Y_plength = np.linalg.norm(Yn, axis = 1, ord=lp)
 
     if rd_rad == None:
-        rd_rad = (X_plength.mean() + Y_plength.mean() + X_plength.std() + X_plength.std())/2
+        rd_rad = (X_plength.mean() + Y_plength.mean() + X_plength.std() + Y_plength.std())/2
 
     if(determin):
         # step = int(2*n / rep)
