@@ -58,7 +58,7 @@ def SEINT_torch(
 
     # PTD calculation
     if(determin):
-        _, rep = rd.shape[1]
+        _, rep = rd.shape
     else:
         if(set_seed != None):
             gen = torch.Generator(device=device)
